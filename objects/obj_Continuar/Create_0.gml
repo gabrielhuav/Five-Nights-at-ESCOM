@@ -5,6 +5,7 @@ ini_close();
 
 // Continuar solo se habilita si ya se ganó la Noche 1
 habilitado = (_ganada >= 1);
+noche_siguiente = min(_ganada + 1, 3);
 
 // Si no está habilitado, se ve atenuado
 image_alpha = habilitado ? 1 : 0.4;
