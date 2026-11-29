@@ -137,6 +137,7 @@
   "resources":[
     {"id":{"name":"fnt_Privacidad","path":"fonts/fnt_Privacidad/fnt_Privacidad.yy",},},
     {"id":{"name":"obj_AnchoredToBackground","path":"objects/obj_AnchoredToBackground/obj_AnchoredToBackground.yy",},},
+    {"id":{"name":"obj_Aturdimiento","path":"objects/obj_Aturdimiento/obj_Aturdimiento.yy",},},
     {"id":{"name":"obj_Bat","path":"objects/obj_Bat/obj_Bat.yy",},},
     {"id":{"name":"obj_BatCamara","path":"objects/obj_BatCamara/obj_BatCamara.yy",},},
     {"id":{"name":"obj_BatCheck","path":"objects/obj_BatCheck/obj_BatCheck.yy",},},
