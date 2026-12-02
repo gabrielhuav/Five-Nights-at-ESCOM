@@ -1,6 +1,19 @@
-// Pila de batería coleccionable: aparece en una cámara aleatoria cada minuto.
+// Pila de batería coleccionable: aparece hasta 3 veces en una cámara aleatoria
 camara_pickup = 0;
 pickup_active = false;
-sprite_index = spr_PilaCamara;
 image_alpha = 0;
-alarm[0] = room_speed * 60;
+
+apariciones_max=3;
+apariciones=0;
+duracion_visible=10;
+recarga=2880;
+
+// Programa la siguiente pila tras una espera al azar
+// Se usa al iniciar la noche, al expirar la pila y al recoger una
+programarSiguiente = function(){
+	if(apariciones<apariciones_max){
+		alarm[0] = game_get_speed(gamespeed_fps) * irandom_range(45, 150);
+	}
+};
+
+programarSiguiente();
