@@ -17,3 +17,9 @@ programarSiguiente = function(){
 };
 
 programarSiguiente();
+
+escala_base = 0.65;
+anim_t = 0;
+brillo = 0;
+image_xscale = escala_base;
+image_yscale = escala_base;
