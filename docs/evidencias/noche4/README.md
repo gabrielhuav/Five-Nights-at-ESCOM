@@ -16,6 +16,6 @@ Se abrió Noche 4 y se seleccionó CAM 01 para comprobar la presencia del Intrus
 
 ## Prueba de las alucinaciones
 
-En Windows, entra a **Noche 4**, pulsa **Comenzar turno** y, con la oficina al frente o una cámara abierta, presiona **F8**. La aparición de prueba dura **2.5 segundos** para facilitar la captura. Las apariciones aleatorias duran **0.2 segundos**. El atajo no cambia la carga ni activa el Game Over.
+En Windows, entra a **Noche 4**, pulsa **Comenzar turno** y, con la oficina al frente o una cámara abierta, presiona **F8**. El atajo y las apariciones aleatorias muestran el mismo primer plano espectral con el texto **TE VEO** durante **0.2 segundos**. Para capturarlo, inicia una grabación de pantalla antes de pulsar F8 y pausa en el fotograma de la aparición. El atajo no cambia la carga ni activa el Game Over.
 
-[08 · Alucinación activada con F8](08-alucinacion-f8.jpg). Captura de la aparición en la oficina durante la prueba en Windows.
+[08 · Alucinación activada con F8](08-alucinacion-f8.jpg). Captura de la primera versión del efecto en Windows, antes del cambio al primer plano espectral.

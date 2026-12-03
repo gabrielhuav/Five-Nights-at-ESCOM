@@ -73,17 +73,36 @@ if (show_card) {
     _button(turn_button, "Volver al frente", c_dkgray, _scale, _ox, _oy);
 } else {
     if (_hallucination) {
-        var _sprite = spr_TeclaAlucinacion;
+        var _portrait = spr_TeclaAlucinacion;
+        // Crop around his face from the pointing portrait at draw time.
+        var _crop_left = 340, _crop_top = 10, _crop_w = 385, _crop_h = 442;
+        var _ghost_size = (hallucination_camera ? 420 : 525) * _scale / _crop_h;
+        var _ghost_x = _ox + hallucination_x * _scale - _crop_w * _ghost_size / 2;
+        var _ghost_y = _oy + (hallucination_camera ? 108 : 70) * _scale;
         var _life = hallucination_remaining / hallucination_duration;
-        var _ghost_size = (hallucination_camera ? 430 : 520) * _scale / sprite_get_height(_sprite);
-        var _ghost_x = _ox + hallucination_x * _scale;
-        var _ghost_y = _oy + (hallucination_camera ? 337 : 360) * _scale;
-        var _ghost_alpha = min(0.94, _life * 2.5);
-        // A faint displaced silhouette suggests interference without flashing the screen.
-        draw_sprite_ext(_sprite, 0, _ghost_x + 8 * _scale, _ghost_y - 3 * _scale,
-            _ghost_size, _ghost_size, 0, make_colour_rgb(114, 144, 164), _ghost_alpha * 0.41);
-        draw_sprite_ext(_sprite, 0, _ghost_x, _ghost_y, _ghost_size, _ghost_size, 0,
-            make_colour_rgb(189, 202, 213), _ghost_alpha);
+        var _opacity = min(1, _life * 3);
+        var _feed_width = hallucination_camera ? 799 : 1280;
+
+        // One brief dark overlay with steady scan lines, without repeated flashes.
+        draw_set_alpha(_opacity * 0.58);
+        _rect(0, 0, _feed_width, 720, make_colour_rgb(10, 16, 8), false, _scale, _ox, _oy);
+
+        draw_sprite_part_ext(_portrait, 0, _crop_left, _crop_top, _crop_w, _crop_h,
+            _ghost_x + 11 * _scale, _ghost_y + 3 * _scale,
+            _ghost_size, _ghost_size, make_colour_rgb(52, 83, 39), _opacity * 0.76);
+        draw_sprite_part_ext(_portrait, 0, _crop_left, _crop_top, _crop_w, _crop_h,
+            _ghost_x, _ghost_y, _ghost_size, _ghost_size, make_colour_rgb(171, 191, 103), _opacity);
+
+        draw_set_alpha(_opacity * 0.24);
+        draw_set_colour(make_colour_rgb(9, 15, 8));
+        for (var _y = 18; _y < 700; _y += 12) {
+            draw_line(_ox, _oy + _y * _scale, _ox + _feed_width * _scale, _oy + _y * _scale);
+        }
+
+        draw_set_alpha(_opacity);
+        _label(hallucination_x + 4, 548, "TE VEO", 4.3, c_black, _scale, _ox, _oy);
+        _label(hallucination_x, 543, "TE VEO", 4.3, make_colour_rgb(228, 221, 176), _scale, _ox, _oy);
+        draw_set_alpha(1);
     }
     if (_front_button) _button(turn_button, "Voltear atrás", c_dkgray, _scale, _ox, _oy);
     if (charge <= 25) _label(640, 135, "¡La caja musical se está apagando!", 1.05, make_colour_rgb(255, 120, 85), _scale, _ox, _oy);

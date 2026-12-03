@@ -33,13 +33,13 @@ if (_pressed && (rear_view || (global.CameraUp == 0 && global.CambioCamara == 0)
     block_front_input = false;
 }
 
-// The Windows QA shortcut extends only the manually triggered apparition.
+// F8 plays the same apparition used by the random timer.
 var _test_hallucination = (os_type == os_windows) && keyboard_check_pressed(vk_f8);
 
 if (rear_view || global.CambioCamara != 0) {
     hallucination_remaining = 0;
 } else if (_test_hallucination) {
-    start_hallucination(2.5);
+    start_hallucination();
 } else if (hallucination_remaining > 0) {
     if (hallucination_camera != (global.CameraUp == 1)) {
         hallucination_remaining = 0;
@@ -49,7 +49,7 @@ if (rear_view || global.CambioCamara != 0) {
 } else {
     hallucination_wait -= seconds_per_step;
     if (hallucination_wait <= 0) {
-        start_hallucination(0.20);
+        start_hallucination();
         hallucination_wait = random_range(22, 40);
     }
 }
