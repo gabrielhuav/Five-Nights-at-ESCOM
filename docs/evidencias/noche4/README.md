@@ -13,3 +13,9 @@ Capturas de partidas en Windows con GameMaker LTS Runtime 2026.0.0.23. La versi�
 | [07 · Game Over](07-game-over.jpg) | La pantalla de derrota identifica a General Tecla como la causa. |
 
 Se abrió Noche 4 y se seleccionó CAM 01 para comprobar la presencia del Intruso. En otra partida se volteó hacia la caja y se dejó que la carga bajara hasta cero para comprobar la secuencia de derrota. Las capturas registran el comportamiento visual en Windows.
+
+## Prueba de las alucinaciones
+
+En Windows, entra a **Noche 4**, pulsa **Comenzar turno** y, con la oficina al frente o una cámara abierta, presiona **F8**. La aparición de prueba dura **2.5 segundos** para facilitar la captura. Las apariciones aleatorias duran **0.2 segundos**. El atajo no cambia la carga ni activa el Game Over.
+
+[08 · Alucinación activada con F8](08-alucinacion-f8.jpg). Captura de la aparición en la oficina durante la prueba en Windows.

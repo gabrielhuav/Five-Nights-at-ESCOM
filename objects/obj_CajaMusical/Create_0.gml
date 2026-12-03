@@ -13,9 +13,16 @@ alert_id = noone;
 // Short visual hallucinations are independent of the box charge.
 hallucination_wait = random_range(13, 24);
 hallucination_remaining = 0;
-hallucination_duration = 0.20;
+hallucination_duration = 0;
 hallucination_x = 0;
 hallucination_camera = false;
+
+start_hallucination = function(_duration) {
+    hallucination_camera = (global.CameraUp == 1);
+    hallucination_x = random_range(240, hallucination_camera ? 565 : 750);
+    hallucination_duration = _duration;
+    hallucination_remaining = _duration;
+};
 
 card_button = [445, 475, 835, 560];
 turn_button = [940, 36, 1210, 118];
