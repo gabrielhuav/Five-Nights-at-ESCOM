@@ -33,6 +33,25 @@ if (_pressed && (rear_view || (global.CameraUp == 0 && global.CambioCamara == 0)
     block_front_input = false;
 }
 
+// Use the front view or the camera feed. Defer during a view transition.
+if (rear_view || global.CambioCamara != 0) {
+    hallucination_remaining = 0;
+} else if (hallucination_remaining > 0) {
+    if (hallucination_camera != (global.CameraUp == 1)) {
+        hallucination_remaining = 0;
+    } else {
+        hallucination_remaining = max(0, hallucination_remaining - seconds_per_step);
+    }
+} else {
+    hallucination_wait -= seconds_per_step;
+    if (hallucination_wait <= 0) {
+        hallucination_camera = (global.CameraUp == 1);
+        hallucination_x = random_range(240, hallucination_camera ? 565 : 750);
+        hallucination_remaining = hallucination_duration;
+        hallucination_wait = random_range(22, 40);
+    }
+}
+
 var _over_wind = rear_view && point_in_rectangle(_mx, _my, wind_button[0], wind_button[1], wind_button[2], wind_button[3]);
 winding = _over_wind && (_pressed || (winding && _held));
 

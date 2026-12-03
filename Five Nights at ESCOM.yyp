@@ -135,6 +135,7 @@
   },
   "name":"Five Nights at ESCOM",
   "resources":[
+    {"id":{"name":"spr_TeclaAlucinacion","path":"sprites/spr_TeclaAlucinacion/spr_TeclaAlucinacion.yy",},},
     {"id":{"name":"spr_GeneralTeclaCaja","path":"sprites/spr_GeneralTeclaCaja/spr_GeneralTeclaCaja.yy",},},
     {"id":{"name":"spr_GeneralTeclaScreamer","path":"sprites/spr_GeneralTeclaScreamer/spr_GeneralTeclaScreamer.yy",},},
     {"id":{"name":"snd_GeneralTeclaGrito","path":"sounds/snd_GeneralTeclaGrito/snd_GeneralTeclaGrito.yy",},},

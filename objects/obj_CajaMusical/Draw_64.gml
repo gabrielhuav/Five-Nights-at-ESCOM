@@ -1,6 +1,8 @@
 if (global.EnergyBlackout || global.game_paused) exit;
 var _front_button = !show_card && !rear_view && global.CameraUp == 0 && global.CambioCamara == 0;
-if (!show_card && !rear_view && !_front_button && charge > 25) exit;
+var _hallucination = !show_card && !rear_view && hallucination_remaining > 0
+    && global.CambioCamara == 0 && hallucination_camera == (global.CameraUp == 1);
+if (!show_card && !rear_view && !_front_button && !_hallucination && charge > 25) exit;
 
 var _layout = layout();
 var _scale = _layout[0], _ox = _layout[1], _oy = _layout[2];
@@ -70,6 +72,19 @@ if (show_card) {
     _button(wind_button, winding ? "Dando cuerda..." : "Mantén para dar cuerda", winding ? c_dkgray : c_maroon, _scale, _ox, _oy);
     _button(turn_button, "Volver al frente", c_dkgray, _scale, _ox, _oy);
 } else {
+    if (_hallucination) {
+        var _sprite = spr_TeclaAlucinacion;
+        var _life = hallucination_remaining / hallucination_duration;
+        var _ghost_size = (hallucination_camera ? 430 : 520) * _scale / sprite_get_height(_sprite);
+        var _ghost_x = _ox + hallucination_x * _scale;
+        var _ghost_y = _oy + (hallucination_camera ? 337 : 360) * _scale;
+        var _ghost_alpha = min(0.94, _life * 2.5);
+        // A faint displaced silhouette suggests interference without flashing the screen.
+        draw_sprite_ext(_sprite, 0, _ghost_x + 8 * _scale, _ghost_y - 3 * _scale,
+            _ghost_size, _ghost_size, 0, make_colour_rgb(114, 144, 164), _ghost_alpha * 0.41);
+        draw_sprite_ext(_sprite, 0, _ghost_x, _ghost_y, _ghost_size, _ghost_size, 0,
+            make_colour_rgb(189, 202, 213), _ghost_alpha);
+    }
     if (_front_button) _button(turn_button, "Voltear atrás", c_dkgray, _scale, _ox, _oy);
     if (charge <= 25) _label(640, 135, "¡La caja musical se está apagando!", 1.05, make_colour_rgb(255, 120, 85), _scale, _ox, _oy);
 }

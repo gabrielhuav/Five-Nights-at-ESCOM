@@ -10,6 +10,13 @@ alert_cooldown = 0;
 melody_id = noone;
 alert_id = noone;
 
+// Short visual hallucinations are independent of the box charge.
+hallucination_wait = random_range(13, 24);
+hallucination_remaining = 0;
+hallucination_duration = 0.20;
+hallucination_x = 0;
+hallucination_camera = false;
+
 card_button = [445, 475, 835, 560];
 turn_button = [940, 36, 1210, 118];
 wind_button = [760, 416, 1130, 536];
