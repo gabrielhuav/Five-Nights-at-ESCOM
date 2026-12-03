@@ -61,6 +61,7 @@
     {"name":"inst_2D47A63D_N2","path":"rooms/N2/N2.yy",},
     {"name":"inst_B5CD34_N2","path":"rooms/N2/N2.yy",},
     {"name":"inst_pause_N2","path":"rooms/N2/N2.yy",},
+    {"name":"inst_55F04C28","path":"rooms/N2/N2.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -80,6 +81,7 @@
         {"$GMRInstance":"v4","%Name":"inst_686DEBF8_N2","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":true,"name":"inst_686DEBF8_N2","objectId":{"name":"obj_Clock","path":"objects/obj_Clock/obj_Clock.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":544.0,"y":928.0,},
         {"$GMRInstance":"v4","%Name":"inst_2D47A63D_N2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2D47A63D_N2","objectId":{"name":"obj_EmptyBat","path":"objects/obj_EmptyBat/obj_EmptyBat.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_B5CD34_N2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_B5CD34_N2","objectId":{"name":"obj_EmptyBat","path":"objects/obj_EmptyBat/obj_EmptyBat.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":-1152.0,"y":864.0,},
+        {"$GMRInstance":"v4","%Name":"inst_55F04C28","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_55F04C28","objectId":{"name":"obj_GeneralTecla","path":"objects/obj_GeneralTecla/obj_GeneralTecla.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":936.0,},
       ],"layers":[],"name":"CamaraEstatica","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Cam18","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_4BE1CEDB_N2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4BE1CEDB_N2","objectId":{"name":"obj_Prismoso18","path":"objects/obj_Prismoso18/obj_Prismoso18.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8.0,"y":936.0,},
