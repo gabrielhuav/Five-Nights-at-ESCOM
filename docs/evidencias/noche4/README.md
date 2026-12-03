@@ -19,3 +19,5 @@ Se abrió Noche 4 y se seleccionó CAM 01 para comprobar la presencia del Intrus
 En Windows, entra a **Noche 4**, pulsa **Comenzar turno** y, con la oficina al frente o una cámara abierta, presiona **F8**. El atajo y las apariciones aleatorias muestran el mismo primer plano espectral con el texto **TE VEO** durante **0.2 segundos**. Para capturarlo, inicia una grabación de pantalla antes de pulsar F8 y pausa en el fotograma de la aparición. El atajo no cambia la carga ni activa el Game Over.
 
 [08 · Alucinación activada con F8](08-alucinacion-f8.jpg). Captura de la primera versión del efecto en Windows, antes del cambio al primer plano espectral.
+
+Prueba manual de la versión `09fca8a` (Windows): se abrió Noche 4, se inició el turno y se pulsó F8. Alexis confirmó que el efecto espectral se mostró correctamente. La captura 08 corresponde a la versión anterior.
