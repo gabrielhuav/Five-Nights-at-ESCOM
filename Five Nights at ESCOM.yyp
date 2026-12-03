@@ -135,6 +135,9 @@
   },
   "name":"Five Nights at ESCOM",
   "resources":[
+    {"id":{"name":"snd_CajaAlerta","path":"sounds/snd_CajaAlerta/snd_CajaAlerta.yy",},},
+    {"id":{"name":"snd_CajaMelodia","path":"sounds/snd_CajaMelodia/snd_CajaMelodia.yy",},},
+    {"id":{"name":"obj_CajaMusical","path":"objects/obj_CajaMusical/obj_CajaMusical.yy",},},
     {"id":{"name":"fnt_Privacidad","path":"fonts/fnt_Privacidad/fnt_Privacidad.yy",},},
     {"id":{"name":"MM1","path":"objects/MM1/MM1.yy",},},
     {"id":{"name":"MMT","path":"objects/MMT/MMT.yy",},},
