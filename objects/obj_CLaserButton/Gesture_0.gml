@@ -1,3 +1,4 @@
+if (instance_exists(obj_CajaMusical) && (obj_CajaMusical.rear_view || obj_CajaMusical.block_front_input)) exit;
 /// @DnDAction : YoYo Games.Common.If_Variable
 /// @DnDVersion : 1
 /// @DnDHash : 11EE0584

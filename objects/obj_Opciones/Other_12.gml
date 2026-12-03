@@ -5,12 +5,12 @@
 
 // Music: the tracks that play in a loop in the background
 // (main menu, office, thanks screen).
-var music = [snd_MM, snd_BKMusic, snd_TY];
+var music = [snd_MM, snd_BKMusic, snd_TY, snd_CajaMelodia];
 
 // Sound effects: every other sound the game plays.
 var effects = [snd_6AM, snd_CamChng, snd_CamDown, snd_CamUp, snd_Electricidad,
     snd_EmptyButton, snd_Footsteps, snd_GameOver, snd_IntrusoJS, snd_Laser,
-    snd_Night, snd_PMJS, snd_Reload];
+    snd_Night, snd_PMJS, snd_Reload, snd_CajaAlerta, snd_GeneralTeclaGrito];
 
 for (var i = 0; i < array_length(music); i++) {
     audio_sound_gain(music[i], global.vol_music, 0);

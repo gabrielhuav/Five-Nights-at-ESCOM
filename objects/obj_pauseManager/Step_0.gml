@@ -4,6 +4,9 @@ var _blackout = variable_global_exists("EnergyBlackout") && global.EnergyBlackou
 
 if (!global.game_paused) {
     if ((_key || pause_request) && !_blackout) {
+        if (instance_exists(obj_CajaMusical)) {
+            with (obj_CajaMusical) stop_box_audio();
+        }
         global.game_paused = true;
         instance_deactivate_all(true);
     }

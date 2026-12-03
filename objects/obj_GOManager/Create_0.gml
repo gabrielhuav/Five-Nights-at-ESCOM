@@ -6,6 +6,10 @@ InstGO = 0;
 var l410F1E72_0 = global.JSBy;
 switch(l410F1E72_0)
 {
+    case 4:
+        InstGO = instance_create_depth(0, 0, -5000, obj_GeneralTeclaJS);
+        alarm_set(0, InstGO.scare_frames);
+        break;
     case 1:
     InstGO = instance_create_layer(0, 0, "Estatica", obj_PMJS);
 
