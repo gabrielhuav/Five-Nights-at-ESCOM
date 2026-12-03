@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_GeneralTeclaJS",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.1820636,
+  "exportDir":"",
+  "name":"snd_GeneralTeclaJS",
+  "parent":{
+    "name":"Efectos de Sonido",
+    "path":"folders/Sonidos/Efectos de Sonido.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_GeneralTeclaJS.mp3",
+  "volume":1.0,
+}

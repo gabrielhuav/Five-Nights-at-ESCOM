@@ -14,4 +14,8 @@ switch(l410F1E72_0)
         InstGO = instance_create_layer(0, 0, "Estatica", obj_IntrusoJS);
         alarm_set(0, 150); // Mantener el jumpscare propio de Intruso
         break;
+	case 3:                                                             
+	    InstGO = instance_create_layer(0, 0, "Estatica", obj_GeneralTeclaJS);                                            
+	    alarm_set(0, 150);                                              
+	    break; 
 }
