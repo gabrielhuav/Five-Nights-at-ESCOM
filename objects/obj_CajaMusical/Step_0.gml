@@ -1,5 +1,3 @@
-if (defeat_screen) exit;
-
 var _layout = layout();
 if (_layout[0] <= 0) exit;
 var _mx = (device_mouse_x_to_gui(0) - _layout[1]) / _layout[0];

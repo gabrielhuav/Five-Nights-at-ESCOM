@@ -1,6 +1,5 @@
 // The rear view shares the existing night. Only the opening card freezes it.
-defeat_screen = (room == GameOver);
-show_card = !defeat_screen;
+show_card = true;
 card_frozen = false;
 rear_view = false;
 block_front_input = false;

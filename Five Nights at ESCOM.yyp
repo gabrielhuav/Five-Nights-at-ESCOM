@@ -135,6 +135,10 @@
   },
   "name":"Five Nights at ESCOM",
   "resources":[
+    {"id":{"name":"spr_GeneralTeclaCaja","path":"sprites/spr_GeneralTeclaCaja/spr_GeneralTeclaCaja.yy",},},
+    {"id":{"name":"spr_GeneralTeclaScreamer","path":"sprites/spr_GeneralTeclaScreamer/spr_GeneralTeclaScreamer.yy",},},
+    {"id":{"name":"snd_GeneralTeclaGrito","path":"sounds/snd_GeneralTeclaGrito/snd_GeneralTeclaGrito.yy",},},
+    {"id":{"name":"obj_GeneralTeclaJS","path":"objects/obj_GeneralTeclaJS/obj_GeneralTeclaJS.yy",},},
     {"id":{"name":"snd_CajaAlerta","path":"sounds/snd_CajaAlerta/snd_CajaAlerta.yy",},},
     {"id":{"name":"snd_CajaMelodia","path":"sounds/snd_CajaMelodia/snd_CajaMelodia.yy",},},
     {"id":{"name":"obj_CajaMusical","path":"objects/obj_CajaMusical/obj_CajaMusical.yy",},},
