@@ -4,7 +4,7 @@
     camara_objetivo = 17;
   
     // Detectar noche (con respaldo por si se prueba la sala directo en el IDE)
-    var _noche = variable_global_exists("Noche") ? global.Noche : ((room == N2) ? 2 : 1);
+    var _noche = variable_global_exists("Noche") ? global.Noche : 1;
     var _fps = game_get_speed(gamespeed_fps);
   
     // La caja de música dura menos conforme avanzan las noches             

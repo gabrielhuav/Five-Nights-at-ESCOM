@@ -1,1 +1,1 @@
-room_goto(N2);
+room_goto(Culturales1);
