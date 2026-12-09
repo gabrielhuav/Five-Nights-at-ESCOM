@@ -1,0 +1,1 @@
+escala = min(escala + 0.05, 0.9);  
