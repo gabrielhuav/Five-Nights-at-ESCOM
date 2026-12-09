@@ -1,3 +1,4 @@
+if (global.CameraUp == 0 && variable_global_exists("AturdidoCamaras") && global.AturdidoCamaras) exit;
 /// @DnDAction : YoYo Games.Common.If_Variable
 /// @DnDVersion : 1
 /// @DnDHash : 59B39F6A

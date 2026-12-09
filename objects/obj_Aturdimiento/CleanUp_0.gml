@@ -1,0 +1,1 @@
+global.AturdidoCamaras = false;
