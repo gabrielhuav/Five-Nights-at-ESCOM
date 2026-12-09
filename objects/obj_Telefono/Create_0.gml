@@ -45,7 +45,7 @@ reproducir = function(_snd, _bucle) {
 };
 
 suena = function(_s) {
-    return _s != -1 && (audio_is_playing(_s) || audio_is_paused(_s));
+    return _s != -1 && (audio_is_playing(_s) || (audio_exists(_s) && audio_is_paused(_s)));
 };
 
 callar = function() {

@@ -13,7 +13,7 @@ if (global.EnergyBlackout) {
 }
 // Olvida los sonidos que ya terminaron.
 global.TelefonoSonidos = array_filter(global.TelefonoSonidos, function(_s) {
-    return audio_is_playing(_s) || audio_is_paused(_s);
+    return audio_is_playing(_s) || (audio_exists(_s) && audio_is_paused(_s));
 });
 
 switch (fase) {
