@@ -8,9 +8,10 @@ event_inherited();
 
 enum FaseTelefono { NADA, LLAMADA_N1, GUARDIA, TIMBRE_INICIO, OPERADORA, ESPERA, SONANDO, HABLANDO, FINAL_CLIC, FINAL }
 
-// Zona tactil sobre el aparato de spr_Culturales1 (x 700-900, y 590-850; la oficina se dibuja en y = -160).
-ANCHO = 200;
-ALTO = 260;
+// Zona tactil sobre el telefono de la oficina de noche en spr_Culturales1 (x 545-950, y 520-820, con el auricular;
+// la oficina se dibuja en y = -160). Termina en y 660 de la sala para no pisar la barra de camaras (y 664-714).
+ANCHO = 405;
+ALTO = 300;
 SEG = game_get_speed(gamespeed_fps);
 SEG_CONTESTAR = 5;
 
