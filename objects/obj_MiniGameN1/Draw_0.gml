@@ -36,7 +36,7 @@ if (estado == 1) {
     draw_sprite_ext(
         spr_student_MGN1, 0,
         jugador_x, jugador_y,
-		0.10, 0.10, 0, c_white, 1
+		1, 1, 0, c_white, 1
     );
 
     // Dibujar al profesor

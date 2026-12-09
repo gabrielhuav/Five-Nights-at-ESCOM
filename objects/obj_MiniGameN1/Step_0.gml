@@ -12,6 +12,16 @@ if (estado == 0) {
         movimiento = -1;
     }
 
+    // Control táctil (Android) o con el ratón: mantener pulsada la mitad
+    // derecha de la pantalla para avanzar y la izquierda para retroceder.
+    if (device_mouse_check_button(0, mb_left)) {
+        if (device_mouse_x_to_gui(0) >= display_get_gui_width() / 2) {
+            movimiento = 1;
+        } else {
+            movimiento = -1;
+        }
+    }
+
     // Mover al jugador
     jugador_x += movimiento * vel_jugador;
 

@@ -6,10 +6,10 @@ escenario = 1;
 
 // Posiciones iniciales
 jugador_x = 180;
-jugador_y = 800;
+jugador_y = 755;
 
 profesor_x = 1050;
-profesor_y = 550;
+profesor_y = 450;
 
 // Velocidades
 vel_jugador = 5;
