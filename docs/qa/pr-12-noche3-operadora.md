@@ -45,7 +45,7 @@ Game tree SHA-256: `788dca718d43d4273c987ebf56e229f3bb6a6cdbdfea870242bed9bbecf4
 - Detección automática en las capturas de la ventana del juego: la oficina, la tableta, el medidor del General Tecla en la cámara 17, el texto verde menta de la pantalla del teléfono y los tonos de piel del Intruso en la cámara 8.
 - Pasadas:
   - Noche 1 (100–105) y Noche 2 (110–114), desde un `progreso.ini` sin progreso.
-  - Noche 3, intentos n3a (120, 121) y n3b (120_b, 121_b, 122): se detuvieron al enviar Esc para pausar, porque con computer use activo Esc detiene al agente. Desde entonces la pausa se probó con P (127).
+  - Noche 3, intentos n3a (120, 121) y n3b (120_b, 121_b): se detuvieron al enviar Esc para pausar, porque con computer use activo Esc detiene al agente. La captura posterior a Esc de n3b quedó cortada al detenerse la ejecución y se conserva como `122_noche3_pausa_en_llamada_incompleta`. Al retomar, el juego estaba en el menú (127). Desde entonces la pausa se probó con P.
   - Noche 3, intento n3c (120_c, 121_c, 122_b, 123, 124_cam11, 124_cam13 y 139): el guion dio cuerda a los 18,5 s de juego sin comprobar el medidor, la caja se vació y a los 29,9 s terminó la partida por el General Tecla.
   - Noche 3, pasada n3d (120_d, 121_d, 122_c, 123_b, 124_cam11_b, 124_cam13_b y 130–137), con la cuerda comprobada en el medidor. Los casos de la Noche 3 citan esta pasada.
   - Volumen (150–153) y compilación de prueba (200–239).
