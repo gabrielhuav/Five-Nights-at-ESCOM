@@ -5,6 +5,12 @@
   
     // Detectar noche (con respaldo por si se prueba la sala directo en el IDE)
     var _noche = variable_global_exists("Noche") ? global.Noche : 1;
+    // En la Noche 4 (PR #14) la caja de música está detrás del escritorio:
+    // la de CAM 17 no participa y la cámara muestra la mesa vacía (spr_Cam17L).
+    if (_noche == 4) {
+        instance_destroy();
+        exit;
+    }
     var _fps = game_get_speed(gamespeed_fps);
   
     // La caja de música dura menos conforme avanzan las noches             
