@@ -1,4 +1,5 @@
 if (global.CameraUp == 0 && variable_global_exists("AturdidoCamaras") && global.AturdidoCamaras) exit;
+if (instance_exists(obj_CajaMusical) && (obj_CajaMusical.rear_view || obj_CajaMusical.block_front_input)) exit;
 /// @DnDAction : YoYo Games.Common.If_Variable
 /// @DnDVersion : 1
 /// @DnDHash : 59B39F6A

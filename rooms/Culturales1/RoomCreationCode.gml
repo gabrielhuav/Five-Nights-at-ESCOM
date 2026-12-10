@@ -10,3 +10,11 @@ if (global.Noche == 3) {
         instance_create_layer(0, 0, "Instances", obj_Aturdimiento);
     }
 }
+
+// Extras launches the independent Night 4; the campaign ends at Night 3.
+// The Intruso is created above, as in every night from Night 2 on.
+if (global.Noche == 4) {
+    instance_create_depth(0, 0, -5000, obj_CajaMusical);
+    // Keep the pause button and overlay above the rear view.
+    with (obj_pauseManager) depth = -6000;
+}
