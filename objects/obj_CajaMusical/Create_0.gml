@@ -1,3 +1,6 @@
+// Test build only: F8 shows a hallucination on demand (Windows). Keep it false in the normal build.
+#macro ALUCINACION_PRUEBA false
+
 // The rear view shares the existing night. Only the opening card freezes it.
 show_card = true;
 card_frozen = false;

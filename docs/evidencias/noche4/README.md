@@ -16,6 +16,8 @@ Se abrió Noche 4 y se seleccionó CAM 01 para comprobar la presencia del Intrus
 
 ## Prueba de las alucinaciones
 
+> Desde su integración en main, F8 sólo funciona en la compilación de prueba, con `#macro ALUCINACION_PRUEBA true` en `objects/obj_CajaMusical/Create_0.gml`. Las apariciones aleatorias no cambian.
+
 En Windows, entra a **Noche 4**, pulsa **Comenzar turno** y, con la oficina al frente o una cámara abierta, presiona **F8**. El atajo y las apariciones aleatorias muestran el mismo primer plano espectral con el texto **TE VEO** durante **0.2 segundos**. Para capturarlo, inicia una grabación de pantalla antes de pulsar F8 y pausa en el fotograma de la aparición. El atajo no cambia la carga ni activa el Game Over.
 
 [08 · Alucinación activada con F8](08-alucinacion-f8.jpg). Captura de la primera versión del efecto en Windows, antes del cambio al primer plano espectral.
