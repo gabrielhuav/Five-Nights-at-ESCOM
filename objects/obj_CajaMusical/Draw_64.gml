@@ -1,7 +1,7 @@
 if (global.EnergyBlackout || global.game_paused) exit;
 var _front_button = !show_card && !rear_view && global.CameraUp == 0 && global.CambioCamara == 0;
 var _hallucination = !show_card && !rear_view && hallucination_remaining > 0
-    && global.CambioCamara == 0 && hallucination_camera == (global.CameraUp == 1);
+    && global.blockCam == 0 && hallucination_camera == (global.CameraUp == 1);
 if (!show_card && !rear_view && !_front_button && !_hallucination && charge > 25) exit;
 
 var _layout = layout();

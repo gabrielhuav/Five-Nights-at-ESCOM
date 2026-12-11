@@ -79,7 +79,7 @@
   "option_android_tv_isgame":false,
   "option_android_tv_supports_leanback":false,
   "option_android_use_facebook":false,
-  "option_android_version":"0.1.10",
+  "option_android_version":"0.1.17",
   "resourceType":"GMAndroidOptions",
   "resourceVersion":"2.0",
 }

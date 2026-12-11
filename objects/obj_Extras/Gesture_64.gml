@@ -1,4 +1,5 @@
 // Global Tap works with mouse and touch even without a sprite hit box.
+if (!unlocked) exit;
 if (instance_exists(obj_MM_Empty) && obj_MM_Empty.privacy_open) exit;
 if (instance_exists(obj_Opciones) && (obj_Opciones.options_open || obj_Opciones.tap_consumed)) exit;
 
