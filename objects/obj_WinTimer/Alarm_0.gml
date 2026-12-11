@@ -22,12 +22,12 @@ if(global.Hora == 7)
 	/// @DnDVersion : 1
 	/// @DnDHash : 449019A6
 	/// @DnDParent : 73B05938
-	/// @DnDArgument : "code" "/// @description Execute Code$(13_10)// Guardar progreso: solo si esta noche supera lo ya guardado$(13_10)ini_open("progreso.ini");$(13_10)var _ganada = ini_read_real("progreso", "noche_ganada", 0);$(13_10)if (global.Noche > _ganada) {$(13_10)    ini_write_real("progreso", "noche_ganada", global.Noche);$(13_10)}$(13_10)ini_close();"
+	/// @DnDArgument : "code" "/// @description Execute Code$(13_10)// Guardar progreso: solo si esta noche supera lo ya guardado$(13_10)ini_open("progreso.ini");$(13_10)var _ganada = ini_read_real("progreso", "noche_ganada", 0);$(13_10)if (global.Noche != 4 && global.Noche > _ganada) {$(13_10)    ini_write_real("progreso", "noche_ganada", global.Noche);$(13_10)}$(13_10)ini_close();"
 	/// @description Execute Code
 	// Guardar progreso: solo si esta noche supera lo ya guardado
 	ini_open("progreso.ini");
 	var _ganada = ini_read_real("progreso", "noche_ganada", 0);
-	if (global.Noche > _ganada) {
+	if (global.Noche != 4 && global.Noche > _ganada) {
 	    ini_write_real("progreso", "noche_ganada", global.Noche);
 	}
 	ini_close();

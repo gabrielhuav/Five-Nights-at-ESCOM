@@ -1,3 +1,4 @@
+if (instance_exists(obj_CajaMusical) && (obj_CajaMusical.rear_view || obj_CajaMusical.block_front_input)) exit;
 // Laser switch: the lever sprite shows the state and obj_CLaser draws the rays behind the door.
 if (global.BatConteo <= 0) {
     audio_stop_sound(snd_EmptyButton);

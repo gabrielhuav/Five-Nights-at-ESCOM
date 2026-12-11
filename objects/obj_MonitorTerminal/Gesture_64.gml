@@ -1,4 +1,5 @@
 // Tapping the desk monitor opens the cameras, the same as the camera button.
+if (instance_exists(obj_CajaMusical) && (obj_CajaMusical.rear_view || obj_CajaMusical.block_front_input)) exit;
 if (global.CameraUp == 1 || global.CambioCamara == 1 || global.blockCam == 1 || global.EnergyBlackout) exit;
 
 var _px = event_data[? "posX"] - x;
