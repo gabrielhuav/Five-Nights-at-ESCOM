@@ -1,3 +1,4 @@
+if (!unlocked) exit;
 if (instance_exists(obj_MM_Empty) && obj_MM_Empty.privacy_open) exit;
 if (instance_exists(obj_Opciones) && obj_Opciones.options_open) exit;
 

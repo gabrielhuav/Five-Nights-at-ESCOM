@@ -36,7 +36,7 @@ if (_pressed && (rear_view || (global.CameraUp == 0 && global.CambioCamara == 0)
 // In the test build, F8 plays the same apparition used by the random timer.
 var _test_hallucination = ALUCINACION_PRUEBA && (os_type == os_windows) && keyboard_check_pressed(vk_f8);
 
-if (rear_view || global.CambioCamara != 0) {
+if (rear_view || global.blockCam != 0) {
     hallucination_remaining = 0;
 } else if (_test_hallucination) {
     start_hallucination();

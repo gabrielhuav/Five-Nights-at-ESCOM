@@ -10,3 +10,8 @@ with (obj_Continuar)
 	noche_actual = 1;
 	image_alpha = 0.4;
 }
+
+with (obj_Extras)
+{
+	unlocked = false;
+}
