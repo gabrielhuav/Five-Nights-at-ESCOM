@@ -39,7 +39,8 @@ if (!global.game_paused) {
     // Use the bundled font with Spanish glyphs instead of the inherited font.
     draw_set_font(fnt_Privacidad);
     draw_text_transformed(_ox + 640 * _s, _oy + 250 * _s, "JUEGO EN PAUSA", 2.5 * _s, 2.5 * _s, 0);
-    draw_text_transformed(_ox + 640 * _s, _oy + 320 * _s, "Toca Reanudar o presiona ESC / P", 1.2 * _s, 1.2 * _s, 0);
+    var _pause_hint = (os_type == os_ios) ? "Toca Reanudar para continuar" : "Toca Reanudar o presiona ESC / P";
+    draw_text_transformed(_ox + 640 * _s, _oy + 320 * _s, _pause_hint, 1.2 * _s, 1.2 * _s, 0);
 
     var _buttons = [[btn_resume, "Reanudar"], [btn_menu, "Salir al Menú"]];
     for (var i = 0; i < 2; i++) {
