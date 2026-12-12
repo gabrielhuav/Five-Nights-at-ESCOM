@@ -1,6 +1,17 @@
 # Actualizaciones de Five Nights at ESCOM en Google Play
 
-**Estado vigente: 0.1.10 (1010) PUBLICADA en la prueba cerrada Alpha. Envío ID 3: enviado el 14 nov 2026 a las 20:35 y publicado a las 20:42 (Ciudad de México), confirmado directamente en Play Console. No es producción abierta.** [Comprobante e historial](ACTUALIZACION_0.1.10_2026-11-14.md).
+**Estado vigente: 0.1.17 (1017) PUBLICADA en Producción y Prueba cerrada - Alpha (junto con la descripción actualizada de la ficha). Envío ID 5: enviado el 12 dic 2026 a las 11:12 a.m. y publicado el 12 dic 2026 a las 11:21 a.m. (Ciudad de México), confirmado directamente en Play Console.** [Informe detallado 0.1.17](ACTUALIZACION_0.1.17_2026-12-12.md).
+
+## Actualización 0.1.17 (1017) · Envío ID 5 · 12 dic 2026
+
+- **Base en GitHub:** `origin/main` en `1dbd3a7` (tras integrar PR #15/#10, #13, #16, #12, #11, #20/#14, #21 y #22). Artefactos compilados desde `d669b08` (`Game tree SHA-256: 698da0d474cb262c42fed1727b24577530b68ed339015f899eea4f468ea26af0`): AAB release `48,892,613` bytes (`AD6AF8F9...0855`) y APK release `58,433,654` bytes (`6F657ADF...7CF0`), firmados con la misma llave de carga (`59:0D:41:...`).
+- **QA y verificación:** [noche4-alucinaciones-desbloqueo-0.1.17.md](../qa/noche4-alucinaciones-desbloqueo-0.1.17.md) (Windows VM y Android `FiveNightsESCOM_Test`, alineación 16 KB verificada estáticamente; sin teléfono físico ni medición acústica nueva en esta ronda).
+- **Play Console (Envío ID 5):** autorizado expresamente por el propietario para **Producción**, **Prueba cerrada - Alpha** y **Ficha de Play Store predeterminada (`es-419`)**. `0` errores bloqueantes y `2` advertencias de diagnóstico habituales (`1017`). Con publicación administrada desactivada, enviado el **12 dic 2026 a las 11:12 a.m.** y confirmado como **Publicado el 12 dic 2026 a las 11:21 a.m.** en [Detalles del envío 5](ACTUALIZACION_0.1.17_2026-12-12.md).
+- **Evidencia local:** `C:\Users\gabri\Downloads\1151055 Administracion\Publicacion Five Nights at ESCOM\Actualizacion Noches 3 y 4 2026-12-11` (incluye presentación `Actualizar_Five_Nights_at_ESCOM_GameMaker_0.1.17_PUBLICADA.pptx` y `8` capturas nuevas en `ficha_nueva/` listas por si se suben manualmente).
+
+## Historial de la versión anterior · 0.1.10 (1010)
+
+**Publicada previamente:** Alpha (`Envío ID 3`, 14 nov 2026, 20:42) y primer lanzamiento a Producción (`Envío ID 4`, 21 nov 2026). [Comprobante e historial 0.1.10](ACTUALIZACION_0.1.10_2026-11-14.md).
 
 ## Siguiente actualización · Auditoría del PR #5
 
