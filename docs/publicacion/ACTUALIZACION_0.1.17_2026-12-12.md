@@ -1,6 +1,6 @@
 # Actualización 0.1.17 (1017) · Noches 3 y 4, oficina nocturna y mejoras
 
-Registro real del 12 de diciembre de 2026, Ciudad de México. **Estado vigente: 0.1.17 (1017) PUBLICADA en Producción y Prueba cerrada - Alpha (junto con la descripción actualizada de la ficha). Envío ID 5: enviado el 12 dic 2026 a las 11:12 a.m. y publicado el 12 dic 2026 a las 11:21 a.m. (Ciudad de México), confirmado directamente en Play Console.**
+Registro real del 12 de diciembre de 2026, Ciudad de México. **Estado vigente: 0.1.17 (1017) PUBLICADA en Producción y Prueba cerrada - Alpha (junto con la descripción actualizada de la ficha). Envío ID 5: enviado el 12 dic 2026 a las 11:12 a.m. y publicado el 12 dic 2026 a las 11:21 a.m. (Ciudad de México), confirmado directamente en Play Console y visible en la ficha pública de Google Play («Actualización: 12 dic 2026»).**
 
 ## 1. Punto de partida en Git (`origin/main`)
 
@@ -51,7 +51,7 @@ Con autorización expresa del propietario (quien cargó manualmente el AAB `0.1.
    - **Envío ID 5** registrado el **12 dic 2026 a las 11:12 a.m.** (Ciudad de México) en estado inicial **En revisión**.
    - En comprobación directa de sólo lectura posterior (12 dic 2026 a las 12:08), [Detalles del envío 5](https://play.google.com/console/u/0/developers/7500976678857575574/app/4976238243139466166/publishing/submission-activity/5/details) confirmó **Estado: Publicado · El dic 12, 2026, 11:21 a.m.** junto con la notificación de publicación de la actualización.
 
-**Resultado real:** `0.1.17 (1017)` está **publicada** tanto en **Producción** como en **Prueba cerrada - Alpha**, junto con la descripción actualizada de la ficha. La confirmación procede del estado **Publicado** verificado directamente en Play Console, no de una descarga nueva desde Play Store en un dispositivo.
+**Resultado real:** `0.1.17 (1017)` está **publicada** tanto en **Producción** como en **Prueba cerrada - Alpha**, junto con la descripción actualizada de la ficha. La confirmación procede del estado **Publicado** verificado directamente en Play Console (12 dic 2026, 12:08) y de la comprobación del propietario ese mismo día en la ficha pública de Google Play (`Actualización: 12 dic 2026`).
 
 ## 5. Entregables locales conservados
 

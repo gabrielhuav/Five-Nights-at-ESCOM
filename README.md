@@ -12,29 +12,29 @@ Proyecto original (2025) de **Carlos Adrián Hernández Torres**. Este fork lo c
 
 ## Google Play
 
-**Estado vigente: 0.1.10 (1010) PUBLICADA en la prueba cerrada Alpha. Envío ID 3: enviado el 14 nov 2026 a las 20:35 y publicado a las 20:42 (Ciudad de México), confirmado directamente en Play Console. No es producción abierta.** [Registro detallado](docs/publicacion/ACTUALIZACION_0.1.10_2026-11-14.md).
+**Estado vigente: 0.1.17 (1017) PUBLICADA en Producción y en Prueba cerrada - Alpha. Envío ID 5: enviado el 12 dic 2026 a las 11:12 a.m. y publicado el 12 dic 2026 a las 11:21 a.m. (Ciudad de México), confirmado directamente en Play Console y visible en la ficha pública de Google Play («Actualización: 12 dic 2026»).** [Registro detallado](docs/publicacion/ACTUALIZACION_0.1.17_2026-12-12.md).
 
-El juego está en una **prueba cerrada** (pista Alpha, México) y sólo pueden instalarlo las cuentas inscritas en la lista de testers del curso.
+El juego ya está disponible en **Producción** en Google Play (México) y conserva además la pista de **prueba cerrada** (Alpha) para los verificadores del curso.
 
 | | |
 |---|---|
 | Paquete | `ovh.gabrielhuav.fivenightsatescom` |
-| Unirse a la prueba | <https://play.google.com/apps/testing/ovh.gabrielhuav.fivenightsatescom> |
-| Ficha en Play Store | <https://play.google.com/store/apps/details?id=ovh.gabrielhuav.fivenightsatescom> |
+| Ficha en Play Store (Producción) | <https://play.google.com/store/apps/details?id=ovh.gabrielhuav.fivenightsatescom> |
+| Unirse a la prueba cerrada (Alpha) | <https://play.google.com/apps/testing/ovh.gabrielhuav.fivenightsatescom> |
 | Política de privacidad | <https://gabrielhuav.github.io/Five-Nights-at-ESCOM/privacy/> |
 
-Cada alumno acepta la invitación e instala el juego con la **misma cuenta de Google** que está registrada en la lista.
+Los verificadores inscritos en Alpha también conservan el acceso con la **misma cuenta de Google** registrada en la lista.
 
 ### Versiones
 
 | Versión (código) | Commit | Contenido | Estado |
 |---|---|---|---|
-| 0.1.0 (1000) | [`5808e2c`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/5808e2cb625a4474795ee57045965a12ba40d076) | Primera versión Android: Noche 1, aviso de privacidad sin conexión, ícono rojo de pixel art y permisos mínimos | Enviada el 24 oct 2026; disponible en la prueba cerrada |
-| 0.1.1 (1001) | [`0adaaaa`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/0adaaaab73c1bdc666d347904d1fdbdf3878a52c) | Noche 2 con el Intruso, guardado de progreso y botón **Continuar** | Enviada a revisión el 7 nov 2026; el propietario informó su lanzamiento el 8 nov 2026 |
-| 0.1.10 (1010) | [`dcfffa8`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/dcfffa824b09d1ecdc42e2da3258a515bb17b564) | Opciones, volumen persistente, borrado con confirmación, pausa táctil y correcciones de texto/audio | Publicada en Alpha el 14 nov 2026, 20:42 (Ciudad de México), envío3; confirmado en Console |
-| Desarrollo (`main`) | — | 0.1.1 + menú de pausa, apagón por batería y atajo de noche ([PR #2](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/2)); panel de Opciones y pausa táctil integrado ([PR #6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6)) | Integrado y publicado en 0.1.10; pruebas y límites documentados |
+| 0.1.0 (1000) | [`5808e2c`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/5808e2cb625a4474795ee57045965a12ba40d076) | Primera versión Android: Noche 1, aviso de privacidad sin conexión, ícono rojo de pixel art y permisos mínimos | Enviada el 24 oct 2026; reemplazada en la prueba cerrada |
+| 0.1.1 (1001) | [`0adaaaa`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/0adaaaab73c1bdc666d347904d1fdbdf3878a52c) | Noche 2 con el Intruso, guardado de progreso y botón **Continuar** | Enviada a revisión el 7 nov 2026; reemplazada |
+| 0.1.10 (1010) | [`dcfffa8`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/dcfffa824b09d1ecdc42e2da3258a515bb17b564) | Opciones, volumen persistente, borrado con confirmación, pausa táctil y correcciones de texto/audio | Publicada en Alpha (14 nov 2026, envío 3) y primer lanzamiento a Producción (21 nov 2026, envío 4) |
+| 0.1.17 (1017) | [`1dbd3a7`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/1dbd3a7) | General Tecla en CAM 17, pila de batería en cámaras, minijuego tras Noche 1, oficina nocturna con palanca del láser y terminal CRT, Noche 3 (Operadora), Noche 4 desbloqueable (`noche_ganada >= 3`) con caja musical trasera y alucinaciones en oficina/cámaras | Publicada en Producción y Alpha el 12 dic 2026 a las 11:21 a.m. (envío 5); visible en Play Store con «Actualización: 12 dic 2026» |
 
-**Estado al 14 nov 2026:** la **0.1.10 (1010)** ya está publicada en la prueba cerrada Alpha, confirmado directamente en Console. Incluye PR #2 y #6, con ú y audio corregidos y sin ajuste de sincronización. [Resultados y límites de las pruebas](docs/pruebas-pr-6-2026-11-14.md).
+**Estado al 12 dic 2026:** la **0.1.17 (1017)** ya está publicada en **Producción** y **Prueba cerrada - Alpha**, confirmado directamente en Play Console y en la ficha pública de Google Play. [Resultados y límites de las pruebas de 0.1.17](docs/qa/noche4-alucinaciones-desbloqueo-0.1.17.md).
 
 Requiere Android 7.0 (API 24) o posterior; objetivo API 36, ARM64. No tiene anuncios, cuentas, compras ni permisos de red: el progreso se guarda sólo en el dispositivo (`progreso.ini`).
 
@@ -54,20 +54,22 @@ Todas son capturas reales del juego: Galaxy S22+ durante la prueba de la 0.1.1 (
 ## Cómo se juega
 
 - **Sobrevive hasta las 6 AM.** El reloj avanza desde las 10 PM; al llegar a las 6 AM ganas la noche.
-- **Vigila.** Abre las cámaras y elige entre CAM 01 y CAM 19 para ubicar a los enemigos en el mapa.
-- **Defiéndete.** El láser protege la oficina. Tanto el láser como las cámaras gastan batería.
-- **Cuida la batería.** Desde la 0.1.10, agotarla desactiva las cámaras y el láser e inicia el apagón, el susto y Game Over.
-- **Noche 2.** Prismoso sigue activo y aparece el **Intruso**: empieza en la cámara 1 y avanza una cámara cada 10 segundos si no lo estás mirando; si llega a la cámara 8, te atrapa.
-- **Continuar.** Al ganar la Noche 1 se guarda el progreso y el menú habilita **Continuar**, que lleva directo a la Noche 2.
+- **Vigila.** Abre las cámaras y elige entre CAM 01 y CAM 19 para ubicar a los enemigos en el mapa, recoger pilas de batería y vigilar la caja musical en CAM 17.
+- **Defiéndete.** Activa la palanca del láser en la oficina nocturna y consulta la terminal CRT en el monitor. Tanto el láser como las cámaras consumen batería.
+- **Cuida la batería.** Agotarla desactiva las cámaras y el láser e inicia el apagón, el susto y Game Over.
+- **Noche 2, minijuego y General Tecla.** Tras completar la Noche 1 se juega un minijuego interactivo. En Noche 2 se suma el **Intruso** y la caja musical del **General Tecla** en CAM 17.
+- **Noche 3 y Noche 4.** Noche 3 incorpora a la **Operadora**, llamadas telefónicas y aturdimiento. Al superar la Noche 3 (`noche_ganada >= 3`), el menú habilita **Noche 4** con vista trasera para dar cuerda a la caja musical y alucinaciones visuales en oficina y cámaras.
+- **Opciones y guardado.** Desde **Opciones** puedes ajustar música/efectos o borrar el progreso (ocultando de inmediato «Noche 4»); **Continuar** avanza hasta la noche desbloqueada.
 
 ### Controles
 
 | Acción | Android (táctil) y Windows (ratón) | Teclado (sólo Windows, en `main`) |
 |---|---|---|
-| Abrir o cerrar cámaras | Barra azul inferior | — |
-| Cambiar de cámara | Botones CAM 01–19 | — |
-| Láser | Botón del láser | — |
-| Pausar o reanudar | Botón de pausa (arriba, a la izquierda del centro) y «Reanudar» | ESC o P |
+| Abrir o cerrar cámaras | Barra azul inferior o monitor CRT | — |
+| Cambiar de cámara / recoger pila / dar cuerda en CAM 17 | Botones CAM 01–19, icono de pila y botón en CAM 17 | — |
+| Láser / aturdir / responder llamada | Palanca en la oficina y botones en pantalla | — |
+| Vista trasera (Noche 4) | Botones «Voltear atrás», «Mantén para dar cuerda» y «Volver al frente» | — |
+| Pausar o reanudar | Botón de pausa (arriba) y «Reanudar» | ESC o P |
 | Salir al menú desde la pausa | Botón «Salir al Menú» | — |
 | Completar la noche (atajo de prueba) | — | Ctrl + Shift + N |
 
@@ -105,7 +107,13 @@ python tools/validate_project.py
 | Juego base: Noche 1, cámaras, láser, batería, victoria y derrota | Carlos Adrián Hernández Torres | Original (2025) |
 | [PR #4](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/4): Noche 2, Intruso, guardado y Continuar | Ximena Moreno Noguerón, José Abel Reyes Castellanos, Jonathan Chávez Romero | Integrado el 29 oct 2026; publicado en la 0.1.1 |
 | Preparación Android y Google Play (privacidad, ícono, paquete, permisos, firma) | Gabriel Hurtado Avilés | Publicado en 0.1.0 y 0.1.1 |
-| [PR #2](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/2): menú de pausa, apagón por batería y atajo Ctrl+Shift+N | Luis Ángel Agustín Fuentes (pausa), Alexis Hernández (apagón y atajo) | Integrado en `main` el 8 nov 2026; no publicado |
+| [PR #2](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/2): menú de pausa, apagón por batería y atajo Ctrl+Shift+N | Luis Ángel Agustín Fuentes (pausa), Alexis Hernández (apagón y atajo) | Integrado en `main` el 8 nov 2026; publicado desde 0.1.10 |
+| [PR #6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6): panel de Opciones, volúmenes y pausa táctil | TheMike54, Ian Reyna, Víctor Moreno López | Integrado en `ae1037c`; publicado desde 0.1.10 |
+| [PR #15](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/15) y auditoría PR #10: General Tecla en CAM 17 y limpieza | Jonathan CR (`fee60d7`) | Integrado el 8 dic 2026; publicado en 0.1.17 |
+| [PR #13](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/13): pila de batería en el sistema de cámaras | José Abel Reyes Castellanos (`AbelHunt3r`, `6324a44`) | Integrado el 8 dic 2026; publicado en 0.1.17 |
+| [PR #16](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/16): minijuego tras completar la Noche 1 | Luis Ángel Agustín Fuentes (`luisAgt`, `c98904c`) | Integrado el 9 dic 2026; publicado en 0.1.17 |
+| [PR #12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12) y [PR #11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11): Noche 3 con la Operadora, oficina nocturna, palanca del láser y terminal CRT | Miguel Ángel Rodríguez Candelario (`TheMike54`, `015dedd` y `5f0afd3`) | Integrados el 9–10 dic 2026; publicados en 0.1.17 |
+| [PR #20](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/20) (PR #14) y [PR #22](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/22): Noche 4, caja musical trasera, alucinaciones en cámaras y desbloqueo (`noche_ganada >= 3`) | Alexis177 (`b7c56ef`) y Gabriel Hurtado Avilés (`1dbd3a7`) | Integrados el 10–11 dic 2026; publicados en 0.1.17 |
 
 Los detalles de la integración del PR #2 están en [docs/integracion-pr-2.md](docs/integracion-pr-2.md).
 

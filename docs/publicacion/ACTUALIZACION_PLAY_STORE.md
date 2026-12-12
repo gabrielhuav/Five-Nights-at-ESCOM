@@ -1,6 +1,6 @@
 # Actualizaciones de Five Nights at ESCOM en Google Play
 
-**Estado vigente: 0.1.17 (1017) PUBLICADA en Producción y Prueba cerrada - Alpha (junto con la descripción actualizada de la ficha). Envío ID 5: enviado el 12 dic 2026 a las 11:12 a.m. y publicado el 12 dic 2026 a las 11:21 a.m. (Ciudad de México), confirmado directamente en Play Console.** [Informe detallado 0.1.17](ACTUALIZACION_0.1.17_2026-12-12.md).
+**Estado vigente: 0.1.17 (1017) PUBLICADA en Producción y Prueba cerrada - Alpha (junto con la descripción actualizada de la ficha). Envío ID 5: enviado el 12 dic 2026 a las 11:12 a.m. y publicado el 12 dic 2026 a las 11:21 a.m. (Ciudad de México), confirmado directamente en Play Console y visible en la ficha pública de Google Play («Actualización: 12 dic 2026»).** [Informe detallado 0.1.17](ACTUALIZACION_0.1.17_2026-12-12.md).
 
 ## Actualización 0.1.17 (1017) · Envío ID 5 · 12 dic 2026
 
