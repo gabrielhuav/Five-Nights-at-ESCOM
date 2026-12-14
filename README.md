@@ -8,6 +8,10 @@
 
 Juego de terror y supervivencia hecho en **GameMaker** y ambientado en la ESCOM (IPN). Cuidas la oficina de seguridad de 10 PM a 6 AM: vigilas las cámaras, activas el láser y administras la batería para que no te alcancen.
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=ovh.gabrielhuav.fivenightsatescom"><img alt="Disponible en Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/es-419_badge_web_generic.png" height="72"></a>
+</p>
+
 Proyecto original (2025) de **Carlos Adrián Hernández Torres**. Este fork lo continúa **Gabriel Hurtado Avilés** ([@gabrielhuav](https://github.com/gabrielhuav)), con el permiso del autor, como proyecto de la materia *Aplicaciones Móviles Nativas* (ESCOM, grupo 7CV4). Los alumnos agregan funciones mediante Pull Requests.
 
 ## Google Play
