@@ -21,6 +21,7 @@
   - Xcode 27.3 exige iOS 15.0 como mínimo. **Corregido** en la misma rama: `option_ios_min_version` pasó a 15.0.
   - La transición `sqn_Menu_Night_2` mostraba el menú antiguo `spr_MM_Base`, con «Extras», «Salir» y «v1.0». **Corregido**: ese texto se pintó de negro.
   - Ver `docs/qa/ios-mac-arreglos-0.1.17.md`.
+  - El fondo de `spr_Periodico` tenía texto en inglés de terceros que mencionaba a personajes de Five Nights at Freddy's. **Corregido**: se cambió por columnas propias en español (ver `docs/qa/ios-mac-periodico-0.1.17.md`). Las capturas de 6.9" para la App Store están en `Publicacion Five Nights at ESCOM/Capturas App Store 6.9 2026-12-17/subir/`.
   - Igor para iOS desde la terminal elige el iPhone físico emparejado y ejecuta `devicectl uninstall` del bundle. Además, sólo termina con `DOTNET_PROCESSOR_COUNT=1` y `-j=1`.
   - No hubo firma, TestFlight ni App Store Connect.
   - El PR #27 (`qa/ios-mac-0.1.17`) queda abierto: el propietario lo unirá al enviar el juego a la App Store.
